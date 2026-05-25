@@ -1,2 +1,2 @@
-# hotel-booking (website webpage)
+# hotel booking website (webpage)
 my first repository
