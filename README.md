@@ -1,2 +1,2 @@
-# hotel-booking-website-web-page-
+# hotel-booking (website webpage)
 my first repository
